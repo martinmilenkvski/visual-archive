@@ -1,0 +1,13 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>Visual Archive VA Logo</title>
+  <desc>Minimal geometric VA monogram logo in black on transparent background.</desc>
+  <g fill="#000000">
+    <!-- V -->
+    <path d="M350 210H515L675 690H535L350 210Z"/>
+    <path d="M775 210H940L690 690H550L775 210Z"/>
+
+    <!-- A -->
+    <path d="M970 210H1125L1280 690H1138L1048 390L958 690H815L970 210Z"/>
+    <path d="M940 520H1135L1175 650H900L940 520Z"/>
+  </g>
+</svg>
